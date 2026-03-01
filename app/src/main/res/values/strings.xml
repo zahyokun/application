@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Orbit</string>
+
+    <string name="add_button">追加</string>
+    <string name="chapter_input">章を入力</string>
+
+</resources>
